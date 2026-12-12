@@ -1,8 +1,8 @@
 {
   "scholar_id": "T70BtHMAAAAJ",
   "name": "Pinglu Zhang (张平路)",
-  "citedby": 245,
-  "citedby5y": 245,
+  "citedby": 246,
+  "citedby5y": 246,
   "hindex": 7,
   "hindex5y": 7,
   "i10index": 6,
@@ -107,7 +107,7 @@
         "citation": "Genome Biology 26 (1), 406 , 2025",
         "pub_year": "2025"
       },
-      "num_citations": 12
+      "num_citations": 13
     },
     "T70BtHMAAAAJ:Tyk-4Ss8FVUC": {
       "author_pub_id": "T70BtHMAAAAJ:Tyk-4Ss8FVUC",
@@ -210,5 +210,5 @@
       "num_citations": 107
     }
   },
-  "updated": "2026-12-04T17:05:37+00:00"
+  "updated": "2026-12-12T01:36:34+00:00"
 }
